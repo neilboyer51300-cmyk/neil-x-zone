@@ -1,0 +1,344 @@
+/* RÈGLES COMMUNES À TOUS LES ÉLÉMENTS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Design général de la page */
+body {
+    background-color: #101010;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Texte en vert Xbox */
+.vert {
+    color: #107C10;
+}
+
+/* EN-TÊTE ET MENU */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #0a0a0a;
+    border-bottom: 2px solid #107C10;
+    position: sticky;
+    top: 0;
+    z-index: 100; /* Garde le menu au-dessus de tous les autres éléments */
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px; /* Espace entre l'image du logo et le texte */
+    text-decoration: none; /* Enlève le soulignement du lien */
+    color: #ffffff;
+}
+
+.logo-img {
+    height: 50px; /* Hauteur fixe du logo */
+    width: auto; /* Garde les proportions */
+    border-radius: 100px; /* Arrondit légèrement les coins */
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 800; /* Texte très gras */
+    letter-spacing: 1px; /* Espace légèrement les lettres */
+}
+
+nav ul {
+    list-style: none; /* Supprime les points des listes à puces */
+    display: flex; /* Aligne les liens du menu horizontalement */
+    gap: 25px; /* Espace entre chaque lien */
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s; /* Animation douce au changement de couleur */
+}
+
+/* Effet quand la souris passe sur un lien (:hover) ou sur la page active (.actif) */
+nav a:hover, nav a.actif {
+    color: #107C10;
+}
+
+/* ==================== BANNIÈRE D'ACCUEIL (HERO) ==================== */
+.hero {
+    height: 75vh; /* Hauteur égale à 75% de la hauteur de l'écran */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    /* Dégradé circulaire vert sombre vers noir */
+    background: radial-gradient(circle at center, #1a2e1a 0%, #101010 70%);
+}
+
+.hero-content {
+    max-width: 750px; /* Empêche le texte d'être trop large sur grand écran */
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #cccccc; /* Gris clair */
+    margin-bottom: 35px;
+}
+
+/* Style des boutons verts */
+.btn-principal {
+    display: inline-block;
+    background-color: #107C10;
+    color: #ffffff;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Effet quand on survole le bouton */
+.btn-principal:hover {
+    background-color: #159e15; /* Vert plus clair */
+    transform: translateY(-2px); /* Fait légèrement monter le bouton */
+}
+
+/* ==================== SECTIONS ET GRILLES DE CARTES ==================== */
+.section {
+    padding: 80px 8%;
+}
+
+.fond-alternatif {
+    background-color: #161616; /* Gris très foncé pour varier le fond */
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 2.3rem;
+    margin-bottom: 50px;
+}
+
+/* Système de grille automatique qui s'adapte à la taille de l'écran */
+.grille-cartes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px; /* Espace entre les cartes */
+}
+
+.carte {
+    background-color: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #2d2d2d;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+/* Animation quand on passe la souris sur une carte */
+.carte:hover {
+    transform: translateY(-5px); /* Soulève la carte */
+    border-color: #107C10; /* Colore la bordure en vert */
+}
+
+/* Pour les consoles détourées sur fond blanc (affichées en entier sans couper) */
+.carte-img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    background-color: #ffffff;
+    padding: 10px;
+}
+
+
+/* Pour les images de jeux en format CARRÉ PARFAIT (1:1) */
+/* Pour un petit carré bien proportionné et centré */
+.carte-img-plein {
+    width: 150px; /* Largeur fixe du carré (tu peux changer 150px en 120px ou 180px) */
+    height: 150px; /* Même hauteur que la largeur pour faire un carré parfait */
+    object-fit: cover; /* Remplit tout le carré sans déformer l'image */
+    object-position: center; /* Centre l'image */
+    border-radius: 10px; /* Coins légèrement arrondis */
+    display: block; /* Nécessaire pour centrer l'image */
+    margin: 0 auto 20px auto; /* Centre le carré horizontalement et ajoute un espace dessous */
+    background-color: #2a2a2a;
+}
+
+.carte h3 {
+    color: #ffffff;
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.carte p {
+    color: #bbbbbb;
+}
+
+/* ==================== PAGE À PROPOS ==================== */
+.page-apropos {
+    min-height: 75vh;
+}
+
+.conteneur-texte {
+    max-width: 800px;
+    margin: 0 auto; /* Centre le bloc horizontalement */
+}
+
+.conteneur-texte h1 {
+    font-size: 2.6rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.intro {
+    font-size: 1.2rem;
+    color: #cccccc;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.bloc-info {
+    margin-bottom: 25px;
+}
+
+.liste-jeux {
+    margin-left: 20px;
+    color: #bbbbbb;
+}
+
+.liste-jeux li {
+    margin-bottom: 8px;
+}
+
+.centre-btn {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* ==================== PIED DE PAGE (FOOTER) ==================== */
+footer {
+    background-color: #0a0a0a;
+    border-top: 2px solid #107C10;
+    padding: 50px 8% 25px 8%;
+    color: #cccccc;
+}
+
+.footer-contenu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 35px;
+    margin-bottom: 35px;
+}
+
+.footer-colonne h3 {
+    color: #ffffff;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.footer-colonne p {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.footer-colonne ul {
+    list-style: none;
+}
+
+.footer-colonne ul li {
+    margin-bottom: 8px;
+}
+
+.footer-colonne a {
+    color: #cccccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-colonne a:hover {
+    color: #107C10;
+}
+
+.footer-bas {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #222222;
+    font-size: 0.9rem;
+}
+
+.mention {
+    font-size: 0.8rem;
+    color: #777777;
+    margin-top: 6px;
+}
+
+/* ==================== PAGE CV BOOTSTRAP ==================== */
+.cv-page {
+    background-color: #101010;
+    color: #ffffff;
+}
+
+.cv-page .bg-black,
+.cv-page .card {
+    background-color: #1e1e1e !important;
+}
+
+.cv-page .border-success,
+.cv-page .bg-success,
+.cv-page .btn-success {
+    border-color: #107C10 !important;
+}
+
+.cv-page .bg-success,
+.cv-page .btn-success {
+    background-color: #107C10 !important;
+}
+
+.cv-page .btn-success {
+    color: #ffffff;
+}
+
+.cv-page .btn-success:hover {
+    background-color: #159e15 !important;
+}
+
+.cv-page .border-secondary,
+.cv-page .card-header {
+    border-color: #2d2d2d !important;
+}
+
+.cv-page .bg-secondary {
+    background-color: #2d2d2d !important;
+}
+
+.cv-page .text-secondary {
+    color: #bbbbbb !important;
+}
+
+.cv-page .badge.bg-dark {
+    background-color: #101010 !important;
+}
+
+/* ==================== ADAPTATION MOBILE (RESPONSIVE) ==================== */
+/* Ces règles s'activent uniquement sur les écrans de moins de 768px (smartphones) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column; /* Empile le logo au-dessus du menu */
+        gap: 15px;
+    }
+    .hero h1 {
+        font-size: 2.2rem; /* Réduit la taille du titre sur petit écran */
+    }
+}

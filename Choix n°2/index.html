@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<!-- Déclare que ce document est une page web en HTML5 -->
+<html lang="fr">
+<!-- Définit la langue principale du site en français -->
+
+<head>
+    <!-- La section HEAD contient les réglages invisibles de la page -->
+    <meta charset="UTF-8">
+    <!-- Permet d'afficher correctement les accents français (é, à, è, etc.) -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Adapte la taille du site aux écrans de téléphones et tablettes -->
+    
+    <title>Neil X-Zone | L'univers Xbox</title>
+    <!-- Titre qui s'affiche dans l'onglet du navigateur -->
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- Relie cette page HTML au fichier de design style.css -->
+</head>
+
+<body>
+    <!-- La section BODY contient tout ce qui est visible à l'écran -->
+
+    <!-- ==================== BARRE DE NAVIGATION ==================== -->
+    <header>
+        <!-- Logo cliquable qui ramène à l'accueil -->
+        <a href="index.html" class="logo-container">
+            <img src="images/logo.png" alt="Logo Neil X-Zone" class="logo-img">
+            <!-- Affiche le texte du logo avec le mot X-ZONE en vert -->
+            <span class="logo-text">NEIL <span class="vert">X-ZONE</span></span>
+        </a>
+
+        <!-- Menu de navigation principal -->
+        <nav>
+            <ul>
+                <!-- Liste à puces transformée en menu horizontal par le CSS -->
+                <li><a href="index.html" class="actif">Accueil</a></li>
+                <!-- Le # permet de glisser directement vers une section de la même page -->
+                <li><a href="#consoles">Les Consoles</a></li>
+                <li><a href="#jeux">Les jeux Xbox</a></li>
+                <!-- Lien vers la deuxième page du site -->
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="bootstrap.html">Mon CV</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ==================== BANNIÈRE D'ACCUEIL ==================== -->
+    <section class="hero">
+        <div class="hero-content">
+            <!-- Titre principal de la page (h1 = le plus important pour Google) -->
+            <h1>Bienvenue sur <span class="vert">Neil X-Zone</span></h1>
+            
+            <!-- Paragraphe d'introduction -->
+            <p>Tout l'univers Xbox au même endroit : l'histoire des consoles, mes jeux préférés et les meilleures astuces pour les joueurs.</p>
+            
+            <!-- Bouton d'action qui descend vers la section des consoles -->
+            <a href="#consoles" class="btn-principal">Explorer l'univers</a>
+            <br>
+            <br>
+            <div class="carte">
+                <video controls width="320" height="240" autoplay muted>
+                    <source src="videos/videoXbox.mp4" type="video/mp4">
+                    Votre navigateur ne prend pas en charge la lecture de vidéos.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECTION LES CONSOLES ==================== -->
+    <!-- L'attribut id="consoles" sert de cible au lien du menu -->
+    <section id="consoles" class="section">
+        <!-- Titre de la section (h2 = sous-titre principal) -->
+        <h2>Les Consoles <span class="vert">Xbox</span></h2>
+
+        <!-- Grille qui aligne les 3 cartes côte à côte -->
+        <div class="grille-cartes">
+            
+            <!-- Carte 1 : Xbox Series X -->
+            <div class="carte">
+            <a href="https://www.xbox.com/fr-FR/consoles/xbox-series-x"><img src="images/seriesx.png" alt="Xbox Series X" class="carte-img"></a>
+                <h3>Xbox Series X</h3>
+                <p>La console la plus puissante de Microsoft. Profitez de la 4K native jusqu'à 120 images par seconde et des temps de chargement ultra-rapides.</p>
+            </div>
+
+            <!-- Carte 2 : Xbox Series S -->
+            <div class="carte">
+            <a href="https://www.xbox.com/fr-fr/consoles/xbox-series-s"><img src="images/seriess.png" alt="Xbox Series S" class="carte-img"></a>
+                <h3>Xbox Series S</h3>
+                <p>Compacte et 100 % numérique. L'accès idéal à la nouvelle génération de jeux vidéo à un tarif accessible.</p>
+            </div>
+
+            <!-- Carte 3 : Xbox 360 (mettre une photo de la console)-->
+            <div class="carte">
+            <a href="https://www.xbox.com/fr-ch/games/xbox-360"><img src="images/xbox360.png" alt="Console Xbox 360" class="carte-img"></a>
+                <h3>Xbox 360 (Mon enfance)</h3>
+                <p>La console légendaire avec laquelle j'ai grandi. Redécouvrez celle qui a marqué toute une génération de joueurs et lancé le jeu en ligne moderne.</p>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- ==================== SECTION LES JEUX XBOX ==================== -->
+    <!-- La classe "fond-alternatif" donne un gris légèrement différent pour séparer les sections -->
+    <section id="jeux" class="section fond-alternatif">
+        <h2>Les Jeux <span class="vert">Xbox</span></h2>
+
+        <!-- Exemple pour la section Les Jeux Xbox -->
+        <div class="grille-cartes">
+    
+     <!-- Carte 1 : GTA VI -->
+    <div class="carte">
+    <a href="https://www.xbox.com/fr-FR/games/store/grand-theft-auto-vi/9np019g7nzxt"><img src="images/gtaVI.png" alt="GTA VI" class="carte-img-plein"></a>
+        <h3>GTA VI</h3>
+    </div>
+    
+    <!-- Carte 2 : Fortnite -->
+    <div class="carte">
+    <a href="https://www.xbox.com/fr-FR/games/store/fortnite/bt5p2x999vh2"><img src="images/fortnite.png" alt="Jeu Fortnite" class="carte-img-plein"></a>
+        <h3>Fortnite</h3>
+    </div>
+
+    <!-- Carte 3 : Minecraft -->
+    <div class="carte">
+    <a href="https://www.xbox.com/fr-LU/games/store/minecraft-java-bedrock-edition-for-pc/9nxp44l49shj"><img src="images/minecraft.png" alt="Jeu Minecraft" class="carte-img-plein"></a>
+        <h3>Minecraft</h3>
+    </div>
+
+    <!-- Carte 4 : Immortal Fenix Rising -->
+    <div class="carte">
+    <a href="https://www.xbox.com/fr-FR/games/store/immortals-fenyx-rising/c07kjzrh0l7s"><img src="images/immortalfenixrising.png" alt="Jeu Immortal Fenix Rising" class="carte-img-plein"></a>
+        <h3>Immortal Fenix Rising</h3>
+    </div>
+
+    <!-- Carte 5 : Kingdom Hearts III -->
+    <div class="carte">
+    <a href="https://www.xbox.com/fr-FR/games/store/kingdom-hearts/c08mw8xhqn9g"><img src="images/kingdomheartsIII.png" alt="Jeu Minecraft" class="carte-img-plein"></a>
+        <h3>Kingdom Hearts III</h3>
+    </div>
+
+    <!-- Carte 6 : Forza Horizon 6 -->
+    <div class="carte">
+    <a href="https://www.xbox.com/fr-fr/games/forza-horizon-6"><img src="images/forzahorizon6.png" alt="Jeu Minecraft" class="carte-img-plein"></a>
+        <h3>Forza Horizon 6</h3>
+    </div>
+
+    <!-- Carte 7 : Cyberpunk 2077 -->
+    <div class="carte">
+    <a href="https://www.xbox.com/fr-FR/games/store/cyberpunk-2077/bx3m8l83bbrw"><img src="images/cyberpunk.png" alt="Jeu Cyberpunk" class="carte-img-plein"></a>
+        <h3>Cyberpunk 2077</h3>
+    </div>
+
+    <!-- Carte 8 : Ark : Survival Ascended -->
+    <div class="carte">
+    <a href="https://www.xbox.com/fr-FR/games/store/ark-survival-evolved/bnblc4zgfnkb"><img src="images/ark.png" alt="Jeu Minecraft" class="carte-img-plein"></a>
+        <h3>Ark : Survival Ascended</h3>
+    </div>
+
+    <!-- Carte 9 : Genshin Impact -->
+    <div class="carte">
+    <a href="https://www.xbox.com/fr-FR/games/store/genshin-impact/9n7tffrrzcc9"><img src="images/genshin.png" alt="Jeu Genshin Impact" class="carte-img-plein"></a>
+        <h3>Genshin Impact</h3>
+    </div>
+
+    </div>
+    </section>
+
+    <!-- Pied de page complet -->
+    <footer>
+        <div class="footer-contenu">
+            <div class="footer-colonne">
+                <h3>NEIL <span class="vert">X-ZONE</span></h3>
+                <p>Le site de référence créé par un passionné pour découvrir tout l'univers Xbox.</p>
+                <p class="ville">Basé à <strong>Frignicourt</strong> (51300)</p>
+            </div>
+
+            <div class="footer-colonne">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="index.html#consoles">Les Consoles</a></li>
+                    <li><a href="index.html#jeux">Les jeux Xbox</a></li>
+                    <li><a href="bootstrap.html">Mon CV</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-colonne">
+                <h3>Contact</h3>
+                <p>Email : <a href="mailto:neil.boyer51300@gmail.com">neil.boyer51300@gmail.com</a></p>
+                <p>Téléphone : <a href="tel:+33749969545">07-49-96-95-45</a></p>
+                <p>Ville : Frignicourt</p>
+            </div>
+        </div>
+
+        <div class="footer-bas">
+            <p>&copy; 2026 <strong>Neil X-Zone</strong> - Tous droits réservés.</p>
+            <p class="mention">Site indépendant non affilié officiellement à Microsoft ou Xbox.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

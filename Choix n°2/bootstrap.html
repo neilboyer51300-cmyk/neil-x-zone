@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon CV | Neil X-Zone</title>
+
+    <!-- Charge Bootstrap pour utiliser ses classes -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Charge les couleurs et le design du site -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="cv-page">
+
+    <!-- Menu du haut -->
+    <header>
+        <a href="index.html" class="logo-container">
+            <img src="images/logo.png" alt="Logo Neil X-Zone" class="logo-img">
+            <span class="logo-text">NEIL <span class="vert">X-ZONE</span></span>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#consoles">Les Consoles</a></li>
+                <li><a href="index.html#jeux">Les jeux Xbox</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="bootstrap.html" class="actif">Mon CV</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteneur principal du CV -->
+    <main class="container my-5">
+        <!-- Présentation -->
+        <div class="card bg-black text-white border-success border-2 mb-4">
+            <div class="card-body p-4 text-center">
+                <h1 class="display-5 fw-bold">Neil <span class="vert">Boyer</span></h1>
+                <p class="lead mb-1">Passionné par les jeux vidéo, l'informatique et le web</p>
+                <p class="text-secondary mb-0">Frignicourt (51300) | neil.boyer51300@gmail.com | 07-49-96-95-45</p>
+            </div>
+        </div>
+
+        <!-- Deux colonnes : compétences à gauche, informations à droite -->
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card bg-black text-white border-secondary mb-4">
+                    <div class="card-header bg-success text-white fw-bold">Compétences</div>
+                    <div class="card-body">
+                        <span class="badge bg-success">HTML5</span>
+                        <span class="badge bg-success">CSS3</span>
+                        <span class="badge bg-secondary">Bootstrap 5</span>
+                        <span class="badge bg-dark border border-secondary mt-2">Univers Xbox / PC</span>
+                    </div>
+                </div>
+
+                <div class="card bg-black text-white border-secondary">
+                    <div class="card-header bg-secondary text-white fw-bold">Qualités</div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item bg-black text-white border-secondary">Curieux et motivé</li>
+                        <li class="list-group-item bg-black text-white border-secondary">Esprit d'équipe</li>
+                        <li class="list-group-item bg-black text-white border-secondary">Persévérant</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <div class="card bg-black text-white border-secondary mb-4">
+                    <div class="card-header bg-success text-white fw-bold">Formation</div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between">
+                            <h5 class="fw-bold">Formation actuelle</h5>
+                            <span class="badge bg-success">2025 - 2026</span>
+                        </div>
+                        <p class="text-secondary mb-1">Établissement scolaire (Frignicourt / Vitry-le-François)</p>
+                        <p class="mb-0">Initiation au développement web (HTML5, CSS3, Bootstrap).</p>
+                    </div>
+                </div>
+
+                <div class="card bg-black text-white border-secondary mb-4">
+                    <div class="card-header bg-secondary text-white fw-bold">Projets & Expériences</div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between">
+                            <h5 class="fw-bold">Site web "Neil X-Zone"</h5>
+                            <span class="badge bg-success">Projet Web</span>
+                        </div>
+                        <p class="mt-2 mb-0">Création complète d'un site sur l'univers Xbox avec HTML, CSS et Bootstrap.</p>
+                    </div>
+                </div>
+
+                <div class="text-end">
+                    <a href="index.html" class="btn btn-success fw-bold">Retour à l'accueil</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-contenu">
+            <div class="footer-colonne">
+                <h3>NEIL <span class="vert">X-ZONE</span></h3>
+                <p>Le site de référence créé par un passionné pour découvrir tout l'univers Xbox.</p>
+                <p class="ville">Basé à <strong>Frignicourt</strong> (51300)</p>
+            </div>
+            <div class="footer-colonne">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="index.html#consoles">Les Consoles</a></li>
+                    <li><a href="index.html#jeux">Les jeux Xbox</a></li>
+                    <li><a href="bootstrap.html">Mon CV</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                </ul>
+            </div>
+            <div class="footer-colonne">
+                <h3>Contact</h3>
+                <p>Email : <a href="mailto:neil.boyer51300@gmail.com">neil.boyer51300@gmail.com</a></p>
+                <p>Téléphone : <a href="tel:+33749969545">07-49-96-95-45</a></p>
+                <p>Ville : Frignicourt</p>
+            </div>
+        </div>
+        <div class="footer-bas">
+            <p>&copy; 2026 <strong>Neil X-Zone</strong> - Tous droits réservés.</p>
+            <p class="mention">Site indépendant non affilié officiellement à Microsoft ou Xbox.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
